@@ -13,7 +13,8 @@ llm = ChatGoogle(
 
 agent = Agent(
     task="Open github and search for browser-use repo",
-    llm=llm
+    llm=llm,
+    
 )
 
 agent.run_sync()
