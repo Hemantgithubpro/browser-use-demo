@@ -18,7 +18,8 @@ llm = ChatGoogle(
 
 agent = Agent(
     # task="Continue working on currently opened tab",
-    task="scroll to the bottom of the page.",
+    # task="scroll to the bottom of the page.",
+    # task="check the currently opened tab and extend bid to 17 jun",
     browser=browser,
     llm=llm
 )
